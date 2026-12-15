@@ -15,8 +15,8 @@
   align-items: center;
 
   border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-  background: #f5f5f5;
+  box-shadow: 0 4px 12px var(--image-box-shadow-color);
+  background: var(--image-box-color);
   border-radius: 5px;
 }
 
@@ -48,15 +48,15 @@
 }
 
 .prevNextBtn {
-  background-color: blueviolet;
-  color: #f5f5f5;
+  background-color: var(--nav-button-color);
+  color: var(--nav-button-text-color);
   border-radius: 5px;
   padding: 10px;
 }
 
 #editBtn {
-  background-color: rgb(63, 24, 217);
-  color: #f5f5f5;
+  background-color: var(--edit-button-color);
+  color: var(--nav-button-text-color);
   border-radius: 5px;
   padding: 10px;
 }

@@ -24,21 +24,21 @@
 }
 
 .status-indicator.online .status-dot {
-  background: #4caf50;
+  background: var(--online-color);
 }
 
 .status-indicator.away .status-dot {
-  background: #ff9800;
+  background: var(--away-color);
 }
 
 .status-indicator.offline .status-dot {
-  background: #f44336;
+  background: var(--offline-color);
 }
 
 .status-info {
   margin: 20px 0;
   padding: 16px;
-  background: #f8f9fa;
+  background: var(--info-box-color);
   border-radius: 8px;
   border-left: 4px solid;
   border-left-color: var(--status-color);
@@ -65,17 +65,17 @@ button {
 }
 
 button:not(:disabled) {
-  background-color: #007bff;
-  color: white;
+  background-color: var(--button-blue-color);
+  color: var(--on-button-color);
 }
 
 button:disabled {
-  background-color: #6c757d;
-  color: #fff;
+  background-color: var(--muted-button-color);
+  color: var(--muted-button-text-color);
   cursor: not-allowed;
   opacity: 0.6;
 }
 
 .status-controls .toggle-btn {
-  background-color: #28a745;
+  background-color: var(--toggle-color);
 }

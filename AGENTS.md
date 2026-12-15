@@ -33,6 +33,19 @@ npx ng build
 Formatting uses Prettier (`.prettierrc`); format the files you change with
 `npx prettier --write <files>`.
 
+## Theming
+
+The app follows the OS/browser theme through `prefers-color-scheme`; there is no
+toggle.
+
+- All colours live as custom properties on `:root` in `src/styles.css`, with
+  their light values.
+- The dark values override those properties in the single
+  `@media (prefers-color-scheme: dark)` block in the same file.
+- New component CSS must use these `var(--...)` custom properties instead of
+  literal colours. Add a new `--<role>-color` property (with a dark value) when
+  none fits.
+
 ## Software factory
 
 `/factory run` builds every open GitHub issue labeled `factory` through

@@ -1,7 +1,7 @@
 .brand-name {
-  border-bottom: 2px solid #007acc;
+  border-bottom: 2px solid var(--header-border-color);
   padding-bottom: 10px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 4px var(--soft-shadow-color);
   margin-bottom: 8px;
 }
 
@@ -20,5 +20,5 @@
 
 a {
   text-decoration: none;
-  color: black;
+  color: var(--nav-link-color);
 }

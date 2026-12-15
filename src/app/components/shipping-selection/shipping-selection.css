@@ -1,6 +1,6 @@
 .container {
   padding: top 10px;
-  border: 1px solid skyblue;
+  border: 1px solid var(--shipping-border-color);
   display: flex;
   align-items: start;
   justify-content: center;

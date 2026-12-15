@@ -9,7 +9,7 @@ section input {
   height: 40px;
   box-sizing: border-box;
 
-  border: 1px solid #ccc;
+  border: 1px solid var(--input-border-color);
   border-radius: 8px;
   padding: 0 10px;
 
@@ -20,11 +20,11 @@ section input {
 }
 
 section input {
-  background: #fff;
+  background: var(--input-background-color);
 }
 section input:focus {
-  border-color: #007bff;
-  background: #eef6ff;
+  border-color: var(--input-focus-border-color);
+  background: var(--input-focus-background-color);
 }
 
 /* + and - buttons */
@@ -35,8 +35,8 @@ section button:not(:first-child) {
   border: none;
   border-radius: 8px;
 
-  background: #007bff;
-  color: white;
+  background: var(--button-blue-color);
+  color: var(--on-button-color);
   font-size: 18px;
   font-weight: bold;
 
@@ -47,7 +47,7 @@ section button:not(:first-child) {
 }
 
 section button:not(:first-child):hover {
-  background: #0056b3;
+  background: var(--button-blue-hover-color);
 }
 
 input {
