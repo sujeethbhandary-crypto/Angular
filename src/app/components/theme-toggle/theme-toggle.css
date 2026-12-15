@@ -1,0 +1,14 @@
+.theme-toggle {
+  padding: 4px 10px;
+  border: 1px solid var(--header-border-color);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--nav-link-color);
+  font: inherit;
+  cursor: pointer;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--header-border-color);
+  outline-offset: 2px;
+}

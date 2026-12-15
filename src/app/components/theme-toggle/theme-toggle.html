@@ -1,0 +1,8 @@
+<button
+  type="button"
+  class="theme-toggle"
+  [attr.aria-label]="theme() === 'light' ? 'Switch to dark mode' : 'Switch to light mode'"
+  (click)="toggle()"
+>
+  {{ theme() === 'light' ? 'Dark mode' : 'Light mode' }}
+</button>
