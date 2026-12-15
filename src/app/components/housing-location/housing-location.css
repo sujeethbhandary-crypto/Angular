@@ -34,7 +34,7 @@
   right: 10px;
   width: 20px;
   height: 20px;
-  background: white;
+  background: var(--surface-color);
   padding: 6px;
   border-radius: 50%;
   z-index: 10;
@@ -64,13 +64,13 @@ section.listing a::after {
 
 .container:active {
   transform: scale(0.97);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 6px var(--soft-shadow-color);
 }
 
 .selected {
   display: block;
-  border: 2px solid #3f51b5;
-  background-color: rgba(63, 81, 181, 0.1);
+  border: 2px solid var(--selection-color);
+  background-color: var(--selection-background-color);
   border-radius: 30px;
   position: relative;
 }

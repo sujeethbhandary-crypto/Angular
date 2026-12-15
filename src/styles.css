@@ -1,14 +1,138 @@
 /* You can add global styles to this file, and also import other style files */
 :root {
+  color-scheme: light dark;
+
   --primary-color: #605dc8;
   --secondary-color: #8b89e6;
   --accent-color: #e8e7fa;
   --shadow-color: #e8e8e8;
+
+  /* Page */
+  --background-color: #ffffff;
+  --text-color: #000000;
+  --nav-link-color: black;
+  --header-border-color: #007acc;
+  --soft-shadow-color: rgba(0, 0, 0, 0.1);
+
+  /* Surfaces */
+  --surface-color: white;
+  --card-shadow-color: rgba(0, 0, 0, 0.15);
+  --panel-color: #fff;
+  --overlay-color: rgba(0, 0, 0, 0.7);
+  --info-box-color: #f8f9fa;
+  --image-box-color: #f5f5f5;
+  --image-box-shadow-color: rgba(0, 0, 0, 0.2);
+
+  /* Buttons */
+  --on-primary-color: white;
+  --on-button-color: white;
+  --danger-color: #e53935;
+  --danger-hover-color: #c62828;
+  --success-color: #4caf50;
+  --success-hover-color: #45a049;
+  --disabled-color: #ccc;
+  --disabled-text-color: #777;
+  --button-blue-color: #007bff;
+  --button-blue-hover-color: #0056b3;
+  --muted-button-color: #6c757d;
+  --muted-button-text-color: #fff;
+  --toggle-color: #28a745;
+  --form-button-color: #007acc;
+  --form-button-hover-color: #005fa3;
+  --nav-button-color: blueviolet;
+  --edit-button-color: rgb(63, 24, 217);
+  --nav-button-text-color: #f5f5f5;
+
+  /* Selection */
+  --selection-color: #3f51b5;
+  --selection-background-color: rgba(63, 81, 181, 0.1);
+  --on-selection-color: white;
+
+  /* Switch */
+  --switch-off-color: #ccc;
+  --switch-knob-color: white;
+
+  /* Inputs */
+  --input-border-color: #ccc;
+  --input-background-color: #fff;
+  --input-focus-border-color: #007bff;
+  --input-focus-background-color: #eef6ff;
+
+  /* Status */
+  --online-color: #4caf50;
+  --away-color: #ff9800;
+  --offline-color: #f44336;
+  --error-color: red;
+  --status-color: currentColor;
+
+  --shipping-border-color: skyblue;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-color: #a5a3f5;
+    --secondary-color: #6f6cd0;
+    --accent-color: #2a2940;
+    --shadow-color: #0a0a0a;
+
+    --background-color: #121212;
+    --text-color: #e8e8e8;
+    --nav-link-color: #e8e8e8;
+    --header-border-color: #3ea6ff;
+    --soft-shadow-color: rgba(0, 0, 0, 0.6);
+
+    --surface-color: #242424;
+    --card-shadow-color: rgba(0, 0, 0, 0.6);
+    --panel-color: #242424;
+    --overlay-color: rgba(0, 0, 0, 0.75);
+    --info-box-color: #1e1e1e;
+    --image-box-color: #1e1e1e;
+    --image-box-shadow-color: rgba(0, 0, 0, 0.6);
+
+    --on-primary-color: #1a1a2e;
+    --danger-color: #c62828;
+    --danger-hover-color: #b71c1c;
+    --success-color: #2e7d32;
+    --success-hover-color: #1b5e20;
+    --disabled-color: #3a3a3a;
+    --disabled-text-color: #8a8a8a;
+    --button-blue-color: #0b5ed7;
+    --button-blue-hover-color: #0a4fb5;
+    --muted-button-color: #495057;
+    --toggle-color: #1e7e34;
+    --form-button-color: #0069b4;
+    --form-button-hover-color: #00548f;
+
+    --selection-color: #8c9eff;
+    --selection-background-color: rgba(140, 158, 255, 0.15);
+    --on-selection-color: #121212;
+
+    --switch-off-color: #555555;
+    --switch-knob-color: #e0e0e0;
+
+    --input-border-color: #757575;
+    --input-background-color: #1e1e1e;
+    --input-focus-border-color: #4da3ff;
+    --input-focus-background-color: #1a2a40;
+
+    --online-color: #66bb6a;
+    --away-color: #ffa726;
+    --offline-color: #ef5350;
+    --error-color: #ff6b6b;
+
+    --shipping-border-color: #4a90b8;
+  }
+}
+
+body {
+  background: var(--background-color);
+  color: var(--text-color);
+}
+
 button.primary {
   padding: 10px;
   border: solid 1px var(--primary-color);
   background: var(--primary-color);
-  color: white;
+  color: var(--on-primary-color);
   border-radius: 8px;
 }

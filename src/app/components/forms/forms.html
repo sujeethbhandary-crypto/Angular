@@ -8,7 +8,7 @@
   <p>Entered First Name = {{ profileForm.get('firstName')?.value }}</p>
 
   @if (firstName.touched && firstName.invalid) {
-    <p style="color: red">No of char should be gretaer thean 6</p>
+    <p class="error-message">No of char should be gretaer thean 6</p>
   }
   <label for="middlename">middlename:</label>
   <input id="middlename" type="text" formControlName="middlename" /> <br />
