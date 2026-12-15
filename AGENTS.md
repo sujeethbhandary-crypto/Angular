@@ -35,16 +35,19 @@ Formatting uses Prettier (`.prettierrc`); format the files you change with
 
 ## Theming
 
-The app follows the OS/browser theme through `prefers-color-scheme`; there is no
-toggle.
+The app follows the OS/browser theme through `prefers-color-scheme` by default.
+The header `ThemeToggle` (`src/app/components/theme-toggle/`) overrides it by
+setting `data-theme="light|dark"` on `<html>` and saving the choice in
+`localStorage` under `theme`. The inline script in `src/index.html` applies the
+saved choice before first paint.
 
-- All colours live as custom properties on `:root` in `src/styles.css`, with
-  their light values.
-- The dark values override those properties in the single
-  `@media (prefers-color-scheme: dark)` block in the same file.
+- All colours live as custom properties on `:root` in `src/styles.css`. Each
+  property that differs between themes is written once as
+  `light-dark(<light>, <dark>)`; `:root[data-theme='light'|'dark']` forces the
+  theme by setting `color-scheme`.
 - New component CSS must use these `var(--...)` custom properties instead of
-  literal colours. Add a new `--<role>-color` property (with a dark value) when
-  none fits.
+  literal colours. Add a new `--<role>-color` property when none fits, using
+  `light-dark(...)` if it differs by theme.
 
 ## Software factory
 

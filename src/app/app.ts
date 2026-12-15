@@ -2,10 +2,11 @@ import { Component, signal, inject } from '@angular/core';
 import { RouterLink, RouterOutlet, Router } from '@angular/router';
 import { Home } from './components/home/home';
 import { Counter } from '@components/counter/counter';
+import { ThemeToggle } from '@components/theme-toggle/theme-toggle';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Home, Counter, RouterLink],
+  imports: [RouterOutlet, Home, Counter, RouterLink, ThemeToggle],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })

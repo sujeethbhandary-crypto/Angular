@@ -21,5 +21,6 @@ describe('App', () => {
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('nav.nav-bar')).toBeTruthy();
+    expect(compiled.querySelector('nav.nav-bar button.theme-toggle')).toBeTruthy();
   });
 });

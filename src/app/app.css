@@ -15,7 +15,10 @@
 /* group links */
 .nav-links {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px 20px;
 }
 
 a {
