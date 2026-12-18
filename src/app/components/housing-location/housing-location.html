@@ -4,6 +4,9 @@
       @if (location().wifi) {
         <img src="/public/wifi.png" class="wifi-icon" alt="WiFi available" />
       }
+      @if (location().laundry) {
+        <img src="/public/laundry.svg" class="laundry-icon" alt="Laundry available" />
+      }
       <img
         class="listing-photo"
         [src]="location().photo"

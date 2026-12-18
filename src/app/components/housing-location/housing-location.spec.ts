@@ -35,4 +35,21 @@ describe('HousingLocation', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should show the laundry badge when laundry is available', async () => {
+    fixture.componentRef.setInput('location', { ...location, laundry: true });
+    await fixture.whenStable();
+
+    const badge: HTMLImageElement | null = fixture.nativeElement.querySelector('img.laundry-icon');
+    expect(badge).not.toBeNull();
+    expect(badge!.getAttribute('alt')).toBe('Laundry available');
+    expect(badge!.getAttribute('src')).toMatch(/\/public\/laundry\.svg$/);
+  });
+
+  it('should not show the laundry badge when laundry is unavailable', async () => {
+    fixture.componentRef.setInput('location', { ...location, laundry: false });
+    await fixture.whenStable();
+
+    expect(fixture.nativeElement.querySelector('img.laundry-icon')).toBeNull();
+  });
 });
