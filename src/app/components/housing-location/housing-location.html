@@ -15,6 +15,15 @@
       />
       <h2 class="listing-heading">{{ location().name }}</h2>
       <p class="listing-location">{{ location().city }}, {{ location().state }}</p>
+      <p class="listing-units">
+        @if (location().availableUnits === 0) {
+          No units available
+        } @else if (location().availableUnits === 1) {
+          1 unit available
+        } @else {
+          {{ location().availableUnits }} units available
+        }
+      </p>
       @if (mode() === 'edit') {
         <button (click)="handleEdit($event)">Edit</button>
       }

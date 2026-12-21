@@ -52,4 +52,28 @@ describe('HousingLocation', () => {
 
     expect(fixture.nativeElement.querySelector('img.laundry-icon')).toBeNull();
   });
+
+  it('should show the plural units text when several units are available', async () => {
+    fixture.componentRef.setInput('location', { ...location, availableUnits: 4 });
+    await fixture.whenStable();
+
+    const units: HTMLElement | null = fixture.nativeElement.querySelector('.listing-units');
+    expect(units?.textContent?.trim()).toBe('4 units available');
+  });
+
+  it('should show the singular units text when one unit is available', async () => {
+    fixture.componentRef.setInput('location', { ...location, availableUnits: 1 });
+    await fixture.whenStable();
+
+    const units: HTMLElement | null = fixture.nativeElement.querySelector('.listing-units');
+    expect(units?.textContent?.trim()).toBe('1 unit available');
+  });
+
+  it('should show no units text when no units are available', async () => {
+    fixture.componentRef.setInput('location', { ...location, availableUnits: 0 });
+    await fixture.whenStable();
+
+    const units: HTMLElement | null = fixture.nativeElement.querySelector('.listing-units');
+    expect(units?.textContent?.trim()).toBe('No units available');
+  });
 });
